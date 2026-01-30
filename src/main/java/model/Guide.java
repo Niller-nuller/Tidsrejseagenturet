@@ -1,0 +1,16 @@
+package model;
+
+public class Guide {
+    private int id;
+    private String name;
+    private String speciality;
+
+    public Guide(int id, String name, String speciality){
+        this.id = id;
+        this.name = name;
+        this.speciality = speciality;
+    }
+    public int getId(){
+        return id;
+    }
+}
