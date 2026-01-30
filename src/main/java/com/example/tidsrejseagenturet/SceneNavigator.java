@@ -1,6 +1,6 @@
 package com.example.tidsrejseagenturet;
 
-import com.sun.tools.javac.Main;
+
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
@@ -20,7 +20,7 @@ public final class  SceneNavigator {
     private static final int DEFAULT_HEIGHT = 600;
 
     // Privat constructor for at forhindre, at klassen instantieres (kun statiske metoder).
-    private SceneNavigator() { }
+    private SceneNavigator() {}
 
     // Simpel version af sceneskift:
     // - Loader FXML'en

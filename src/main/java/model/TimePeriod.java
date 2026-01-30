@@ -1,7 +1,10 @@
 package model;
 
+import database.TimePeriodRepository;
+
 public class TimePeriod {
-    private int id;
+    private final TimePeriodRepository timePeriodRepository = new TimePeriodRepository();
+    private final int id;
     private String name;
     private String description;
     public TimePeriod(int id, String name, String description){
@@ -11,5 +14,21 @@ public class TimePeriod {
     }
     public int getId(){
         return id;
+    }
+
+    public String getName(){
+        return name;
+    }
+
+    public void setName(String name){
+        this.name = name;
+    }
+
+    public String getDescription(){
+        return description;
+    }
+
+    public void setDescription(String description){
+        this.description = description;
     }
 }

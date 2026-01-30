@@ -18,6 +18,7 @@ public class Main extends Application {
         Scene scene = new Scene(root, 900, 600);
         stage.setTitle("Timemachine.com");
         stage.setScene(scene);
+        stage.setResizable(false);
         stage.show();
     }
 }
