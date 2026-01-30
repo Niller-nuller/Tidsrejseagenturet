@@ -8,15 +8,16 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #cfcfcf;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #cfcfcf;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tidsrejseagenturet.ControllerHomescreen">
     <children>
-        <HBox prefHeight="50.0" prefWidth="600.0">
+        <HBox prefHeight="50.0" prefWidth="900.0">
             <children>
-                <Button mnemonicParsing="false" prefHeight="50.0" prefWidth="150.0" text="Admin Panel" />
-                <Button mnemonicParsing="false" prefHeight="50.0" prefWidth="150.0" text="Tidsmaskiner" />
-                <Button mnemonicParsing="false" prefHeight="50.0" prefWidth="150.0" text="Tidsperioder" />
-                <Button mnemonicParsing="false" prefHeight="50.0" prefWidth="150.0" text="Guides" />
+                <Button mnemonicParsing="false" onAction="#onClickAdminPanel" prefHeight="50.0" prefWidth="150.0" text="Admin Panel" />
+                <Button mnemonicParsing="false" onAction="#onClickTidsmaskiner" prefHeight="50.0" prefWidth="150.0" text="Tidsmaskiner" />
+                <Button mnemonicParsing="false" onAction="#onClickTidsalder" prefHeight="50.0" prefWidth="150.0" text="Tidsperioder" />
+                <Button mnemonicParsing="false" onAction="#onClickGuides" prefHeight="50.0" prefWidth="150.0" text="Guides" />
+            <Button layoutX="150.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="150.0" text="Hone" />
+            <Button mnemonicParsing="false" onAction="#onClickBooking" prefHeight="150.0" prefWidth="150.0" text="Booking" />
             </children>
         </HBox>
         <Label layoutX="25.0" layoutY="65.0" text="Oversigt">
@@ -32,6 +33,5 @@
                 <TableColumn prefWidth="100.0" text="Book" />
             </columns>
         </TableView>
-        <Button layoutX="474.0" layoutY="65.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="100.0" text="Add user" />
     </children>
 </AnchorPane>

@@ -1,25 +1,37 @@
 package com.example.tidsrejseagenturet;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 
 import java.io.IOException;
 
 public class ControllerHomescreen {
 
-
+    /// ----------------------------------------------------------------
+    ///  Scene Navigator
+    @FXML
     public void onClickAdminPanel (ActionEvent event) throws IOException {
-        SceneNavigator.switchTo(event, "AdminPanel");
+        SceneNavigator.switchTo(event, "AdminPanel.fxml");
+    }
+    @FXML
+    public void onClickTidsmaskiner (ActionEvent event) throws IOException {
+        SceneNavigator.switchTo(event, "Tidsmaskiner.fxml");
+    }
+    @FXML
+    public void onClickTidsalder (ActionEvent event) throws IOException {
+        SceneNavigator.switchTo(event, "Tidsalder.fxml");
     }
 
-    public void onClickTidsmaskiner (ActionEvent event) {
-
+    @FXML
+    public void onClickGuides (ActionEvent event) throws IOException {
+        SceneNavigator.switchTo(event, "AddUser.fxml");
     }
 
-    public void onClickTidsalder (ActionEvent event) {
-
+    public void onClickBooking (ActionEvent event) throws IOException {
+        SceneNavigator.switchTo(event, "Booking.fxml");
     }
 
-    public void onClickAddUser (ActionEvent event) {
+    /// ----------------------------------------------------------------
 
-    }
+
 }
